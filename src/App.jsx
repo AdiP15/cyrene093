@@ -236,12 +236,12 @@ function App() {
       </div>
 
       {appState === 'boot' && (
-        <div className="text-green-500 font-mono w-full max-w-3xl text-left animate-fade-in p-8 border border-green-900/50 rounded bg-green-950/10 shadow-[0_0_30px_rgba(34,197,94,0.05)] cursor-pointer">
-          <p className="mb-2">Booting system...</p>
-          <p className="mb-2">Memory test: 640K OK</p>
-          <p className="mb-2">Loading audio interface... OK</p>
-          <p className="mb-8">Establishing remote link...</p>
-          <p className="text-xl">
+        <div className="text-green-500 font-mono w-full max-w-3xl text-left animate-fade-in p-4 md:p-8 border border-green-900/50 rounded bg-green-950/10 shadow-[0_0_30px_rgba(34,197,94,0.05)] cursor-pointer text-sm md:text-base">
+          <p className="mb-1 md:mb-2">Booting system...</p>
+          <p className="mb-1 md:mb-2">Memory test: 640K OK</p>
+          <p className="mb-1 md:mb-2">Loading audio interface... OK</p>
+          <p className="mb-6 md:mb-8">Establishing remote link...</p>
+          <p className="text-base md:text-xl">
             <Typewriter text="Press any key or tap to continue" delay={50} />
             <span className="animate-pulse">_</span>
           </p>
@@ -249,12 +249,12 @@ function App() {
       )}
 
       {appState === 'morse' && (
-        <div className="text-green-500 font-mono w-full max-w-5xl text-left p-6 md:p-8 border border-green-900/50 rounded bg-green-950/10 shadow-[0_0_30px_rgba(34,197,94,0.05)] overflow-hidden">
-          <p className="text-base md:text-xl tracking-[0.2em] whitespace-nowrap mb-4 font-bold min-h-[2rem] md:min-h-[3rem]">
+        <div className="text-green-500 font-mono w-full max-w-5xl text-left p-4 md:p-8 border border-green-900/50 rounded bg-green-950/10 shadow-[0_0_30px_rgba(34,197,94,0.05)] overflow-hidden">
+          <p className="text-base md:text-xl tracking-[0.1em] md:tracking-[0.2em] break-words whitespace-pre-wrap mb-4 font-bold min-h-[4rem] md:min-h-[3rem]">
             {morseData.morse}
             <span className="animate-pulse">_</span>
           </p>
-          <p className="text-sm md:text-lg opacity-70 tracking-[0.3em] min-h-[2rem]">
+          <p className="text-sm md:text-lg opacity-70 tracking-[0.1em] md:tracking-[0.3em] min-h-[2rem]">
             {morseData.text}
           </p>
         </div>
